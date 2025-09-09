@@ -1,0 +1,1434 @@
+{
+    "G18": {
+      "gloss": "benefit",
+      "kjv_usage": [
+        "benefit",
+        "good"
+      ],
+      "lemma": "ἀγαθός",
+      "translit": "agathos",
+      "pos": "Adj",
+      "strongs_def": "Good, beneficial, useful."
+    },
+    "G26": {
+      "gloss": "love",
+      "kjv_usage": [
+        "love",
+        "love’s"
+      ],
+      "lemma": "ἀγάπη",
+      "translit": "agapē",
+      "pos": "Noun",
+      "strongs_def": "Love; especially love of choice and commitment."
+    },
+    "G27": {
+      "gloss": "beloved",
+      "kjv_usage": [
+        "beloved",
+        "dearly"
+      ],
+      "lemma": "ἀγαπητός",
+      "translit": "agapētos",
+      "pos": "Adj",
+      "strongs_def": "Beloved; dearly loved."
+    },
+    "G40": {
+      "gloss": "saints",
+      "kjv_usage": [
+        "saints"
+      ],
+      "lemma": "ἅγιος",
+      "translit": "hagios",
+      "pos": "Adj/Noun",
+      "strongs_def": "Holy; set apart; as a noun, saints."
+    },
+    "G80": {
+      "gloss": "brother",
+      "kjv_usage": [
+        "brother"
+      ],
+      "lemma": "ἀδελφός",
+      "translit": "adelphos",
+      "pos": "Noun",
+      "strongs_def": "A brother; a fellow believer."
+    },
+    "G91": {
+      "gloss": "wronged",
+      "kjv_usage": [
+        "wronged"
+      ],
+      "lemma": "ἀδικέω",
+      "translit": "adikeō",
+      "pos": "Verb",
+      "strongs_def": "To wrong, injure, act unjustly."
+    },
+    "G1063": {
+      "gloss": "for",
+      "kjv_usage": [
+        "For"
+      ],
+      "lemma": "γάρ",
+      "translit": "gar",
+      "pos": "Conj",
+      "strongs_def": "For; explanatory or causal."
+    },
+    "G1080": {
+      "gloss": "begotten",
+      "kjv_usage": [
+        "begotten",
+        "have"
+      ],
+      "lemma": "γεννάω",
+      "translit": "gennaō",
+      "pos": "Verb",
+      "strongs_def": "To beget; to give birth; to cause to be."
+    },
+    "G1096": {
+      "gloss": "become",
+      "kjv_usage": [
+        "become"
+      ],
+      "lemma": "γίνομαι",
+      "translit": "ginomai",
+      "pos": "Verb",
+      "strongs_def": "To become, be, happen; come into being."
+    },
+    "G1106": {
+      "gloss": "mind",
+      "kjv_usage": [
+        "mind"
+      ],
+      "lemma": "γνώμη",
+      "translit": "gnōmē",
+      "pos": "Noun",
+      "strongs_def": "Opinion, judgment, decision; consent."
+    },
+    "G1125": {
+      "gloss": "written",
+      "kjv_usage": [
+        "written",
+        "wrote"
+      ],
+      "lemma": "γράφω",
+      "translit": "graphō",
+      "pos": "Verb",
+      "strongs_def": "To write; inscribe."
+    },
+    "G1161": {
+      "gloss": "but",
+      "kjv_usage": [
+        "But",
+        "but"
+      ],
+      "lemma": "δέ",
+      "translit": "de",
+      "pos": "Conj",
+      "strongs_def": "But; and; mild adversative/continuative."
+    },
+    "G1198": {
+      "gloss": "prisoner",
+      "kjv_usage": [
+        "prisoner"
+      ],
+      "lemma": "δέσμιος",
+      "translit": "desmios",
+      "pos": "Noun/Adj",
+      "strongs_def": "A prisoner; one bound."
+    },
+    "G1199": {
+      "gloss": "bonds",
+      "kjv_usage": [
+        "bonds"
+      ],
+      "lemma": "δεσμός",
+      "translit": "desmos",
+      "pos": "Noun",
+      "strongs_def": "Bond; chain; imprisonment."
+    },
+    "G1214": {
+      "gloss": "demas",
+      "kjv_usage": [
+        "Demas"
+      ],
+      "lemma": "Δημᾶς",
+      "translit": "Dēmas",
+      "pos": "Noun, prop",
+      "strongs_def": "Demas, a coworker of Paul."
+    },
+    "G1223": {
+      "gloss": "through",
+      "kjv_usage": [
+        "through"
+      ],
+      "lemma": "διά",
+      "translit": "dia",
+      "pos": "Prep",
+      "strongs_def": "Through; by means of; because of."
+    },
+    "G1247": {
+      "gloss": "ministered",
+      "kjv_usage": [
+        "ministered",
+        "might",
+        "have"
+      ],
+      "lemma": "διακονέω",
+      "translit": "diakoneō",
+      "pos": "Verb",
+      "strongs_def": "To serve, minister, wait upon."
+    },
+    "G1352": {
+      "gloss": "wherefore",
+      "kjv_usage": [
+        "Wherefore"
+      ],
+      "lemma": "διό",
+      "translit": "dio",
+      "pos": "Conj",
+      "strongs_def": "Therefore; for this reason."
+    },
+    "G1401": {
+      "gloss": "servant",
+      "kjv_usage": [
+        "servant"
+      ],
+      "lemma": "δοῦλος",
+      "translit": "doulos",
+      "pos": "Noun",
+      "strongs_def": "A slave, bondservant; one devoted to service."
+    },
+    "G1487": {
+      "gloss": "if",
+      "kjv_usage": [
+        "If"
+      ],
+      "lemma": "εἰ",
+      "translit": "ei",
+      "pos": "Conj",
+      "strongs_def": "If; whether."
+    },
+    "G1492": {
+      "gloss": "knowing",
+      "kjv_usage": [
+        "knowing"
+      ],
+      "lemma": "οἶδα",
+      "translit": "oida",
+      "pos": "Verb",
+      "strongs_def": "To know (intuitively), to be aware."
+    },
+    "G1510": {
+      "gloss": "was",
+      "kjv_usage": [
+        "be",
+        "are",
+        "is",
+        "was"
+      ],
+      "lemma": "εἰμί",
+      "translit": "eimi",
+      "pos": "Verb",
+      "strongs_def": "To be, exist."
+    },
+    "G1515": {
+      "gloss": "peace",
+      "kjv_usage": [
+        "peace"
+      ],
+      "lemma": "εἰρήνη",
+      "translit": "eirēnē",
+      "pos": "Noun",
+      "strongs_def": "Peace; harmony, well-being."
+    },
+    "G1519": {
+      "gloss": "for",
+      "kjv_usage": [
+        "for",
+        "toward"
+      ],
+      "lemma": "εἰς",
+      "translit": "eis",
+      "pos": "Prep",
+      "strongs_def": "Into; to; for (result/purpose)."
+    },
+    "G1577": {
+      "gloss": "church",
+      "kjv_usage": [
+        "church"
+      ],
+      "lemma": "ἐκκλησία",
+      "translit": "ekklēsia",
+      "pos": "Noun",
+      "strongs_def": "Assembly; congregation; church."
+    },
+    "G1596": {
+      "gloss": "willingly",
+      "kjv_usage": [
+        "willingly"
+      ],
+      "lemma": "ἑκούσιος?",
+      "translit": "hekousiōs?",
+      "pos": "Adv",
+      "strongs_def": "Willingly; voluntarily."
+    },
+    "G166": {
+      "gloss": "ever",
+      "kjv_usage": [
+        "ever"
+      ],
+      "lemma": "αἰώνιος",
+      "translit": "aiōnios",
+      "pos": "Adj",
+      "strongs_def": "Eternal; everlasting; perpetual."
+    },
+    "G1677": {
+      "gloss": "put",
+      "kjv_usage": [
+        "put"
+      ],
+      "lemma": "ἐλλογάω",
+      "translit": "ellogaō",
+      "pos": "Verb",
+      "strongs_def": "To charge to one’s account; impute."
+    },
+    "G1679": {
+      "gloss": "trust",
+      "kjv_usage": [
+        "trust"
+      ],
+      "lemma": "ἐλπίζω",
+      "translit": "elpizō",
+      "pos": "Verb",
+      "strongs_def": "To hope; expect; trust."
+    },
+    "G1722": {
+      "gloss": "in",
+      "kjv_usage": [
+        "in"
+      ],
+      "lemma": "ἐν",
+      "translit": "en",
+      "pos": "Prep",
+      "strongs_def": "In; among; within."
+    },
+    "G1756": {
+      "gloss": "effectual",
+      "kjv_usage": [
+        "effectual"
+      ],
+      "lemma": "ἐνεργής",
+      "translit": "energēs",
+      "pos": "Adj",
+      "strongs_def": "Effective; active; powerful in effect."
+    },
+    "G1889": {
+      "gloss": "epaphras",
+      "kjv_usage": [
+        "Epaphras"
+      ],
+      "lemma": "Ἐπαφρᾶς",
+      "translit": "Epaphras",
+      "pos": "Noun, prop",
+      "strongs_def": "Epaphras, a Christian coworker."
+    },
+    "G1909": {
+      "gloss": "in",
+      "kjv_usage": [
+        "in"
+      ],
+      "lemma": "ἐπί",
+      "translit": "epi",
+      "pos": "Prep",
+      "strongs_def": "On, upon; over; because of."
+    },
+    "G191": {
+      "gloss": "hearing",
+      "kjv_usage": [
+        "Hearing"
+      ],
+      "lemma": "ἀκούω",
+      "translit": "akouō",
+      "pos": "Verb",
+      "strongs_def": "To hear; listen; understand."
+    },
+    "G1922": {
+      "gloss": "acknowledging",
+      "kjv_usage": [
+        "acknowledging"
+      ],
+      "lemma": "ἐπίγνωσις",
+      "translit": "epignōsis",
+      "pos": "Noun",
+      "strongs_def": "Full knowledge; recognition."
+    },
+    "G2004": {
+      "gloss": "enjoin",
+      "kjv_usage": [
+        "enjoin"
+      ],
+      "lemma": "ἐπιτάσσω",
+      "translit": "epitassō",
+      "pos": "Verb",
+      "strongs_def": "To command; enjoin; order."
+    },
+    "G2036": {
+      "gloss": "say",
+      "kjv_usage": [
+        "do",
+        "say"
+      ],
+      "lemma": "εἶπον",
+      "translit": "eipon",
+      "pos": "Verb (aor)",
+      "strongs_def": "To say; speak (aorist of legō)."
+    },
+    "G2090": {
+      "gloss": "prepare",
+      "kjv_usage": [
+        "prepare"
+      ],
+      "lemma": "ἑτοιμάζω",
+      "translit": "hetoimazō",
+      "pos": "Verb",
+      "strongs_def": "To prepare; make ready."
+    },
+    "G2098": {
+      "gloss": "gospel",
+      "kjv_usage": [
+        "gospel"
+      ],
+      "lemma": "εὐαγγέλιον",
+      "translit": "euangelion",
+      "pos": "Noun",
+      "strongs_def": "Good news; the gospel."
+    },
+    "G2173": {
+      "gloss": "profitable",
+      "kjv_usage": [
+        "profitable"
+      ],
+      "lemma": "εὔχρηστος",
+      "translit": "euchrēstos",
+      "pos": "Adj",
+      "strongs_def": "Useful; serviceable; profitable."
+    },
+    "G2174": {
+      "gloss": "withal",
+      "kjv_usage": [
+        "withal"
+      ],
+      "lemma": "ἅμα",
+      "translit": "hama",
+      "pos": "Adv",
+      "strongs_def": "At the same time; together; withal."
+    },
+    "G2192": {
+      "gloss": "having",
+      "kjv_usage": [
+        "Having",
+        "have",
+        "hast"
+      ],
+      "lemma": "ἔχω",
+      "translit": "echō",
+      "pos": "Verb",
+      "strongs_def": "To have; hold; possess."
+    },
+    "G2233": {
+      "gloss": "count",
+      "kjv_usage": [
+        "count"
+      ],
+      "lemma": "ἡγέομαι",
+      "translit": "hēgeomai",
+      "pos": "Verb",
+      "strongs_def": "To lead; consider; count; regard."
+    },
+    "G2309": {
+      "gloss": "would",
+      "kjv_usage": [
+        "would"
+      ],
+      "lemma": "θέλω",
+      "translit": "thelō",
+      "pos": "Verb",
+      "strongs_def": "To will; wish; desire; intend."
+    },
+    "G2316": {
+      "gloss": "god",
+      "kjv_usage": [
+        "God",
+        "God"
+      ],
+      "lemma": "θεός",
+      "translit": "theos",
+      "pos": "Noun",
+      "strongs_def": "God; the supreme Deity."
+    },
+    "G235": {
+      "gloss": "but",
+      "kjv_usage": [
+        "but"
+      ],
+      "lemma": "ἀλλά",
+      "translit": "alla",
+      "pos": "Conj",
+      "strongs_def": "But; rather; on the contrary."
+    },
+    "G2398": {
+      "gloss": "own",
+      "kjv_usage": [
+        "own"
+      ],
+      "lemma": "ἴδιος",
+      "translit": "idios",
+      "pos": "Adj/Pron",
+      "strongs_def": "One’s own; private; personal."
+    },
+    "G2424": {
+      "gloss": "jesus",
+      "kjv_usage": [
+        "Jesus",
+        "Jesus",
+        "Jesus",
+        "Jesus"
+      ],
+      "lemma": "Ἰησοῦς",
+      "translit": "Iēsous",
+      "pos": "Noun, prop",
+      "strongs_def": "Jesus (of Heb. origin Joshua)."
+    },
+    "G2532": {
+      "gloss": "also",
+      "kjv_usage": [
+        "also",
+        "also",
+        "and",
+        "even",
+        "also"
+      ],
+      "lemma": "καί",
+      "translit": "kai",
+      "pos": "Conj",
+      "strongs_def": "And; also; even."
+    },
+    "G2722": {
+      "gloss": "retained",
+      "kjv_usage": [
+        "have",
+        "retained"
+      ],
+      "lemma": "κατέχω",
+      "translit": "katechō",
+      "pos": "Verb",
+      "strongs_def": "To hold fast; restrain; retain."
+    },
+    "G281": {
+      "gloss": "amen",
+      "kjv_usage": [
+        "Amen"
+      ],
+      "lemma": "ἀμήν",
+      "translit": "amēn",
+      "pos": "Interj",
+      "strongs_def": "Amen; truly; so be it."
+    },
+    "G2842": {
+      "gloss": "communication",
+      "kjv_usage": [
+        "communication"
+      ],
+      "lemma": "κοινωνία",
+      "translit": "koinōnia",
+      "pos": "Noun",
+      "strongs_def": "Fellowship; sharing; participation."
+    },
+    "G2844": {
+      "gloss": "partner",
+      "kjv_usage": [
+        "partner"
+      ],
+      "lemma": "κοινωνός",
+      "translit": "koinōnos",
+      "pos": "Noun",
+      "strongs_def": "A partner; sharer; companion."
+    },
+    "G2962": {
+      "gloss": "lord",
+      "kjv_usage": [
+        "Lord",
+        "Lord",
+        "Lord",
+        "Lord"
+      ],
+      "lemma": "κύριος",
+      "translit": "kyrios",
+      "pos": "Noun",
+      "strongs_def": "Lord; master; owner; title for God/Christ."
+    },
+    "G3004": {
+      "gloss": "say",
+      "kjv_usage": [
+        "say"
+      ],
+      "lemma": "λέγω",
+      "translit": "legō",
+      "pos": "Verb",
+      "strongs_def": "To say; speak; tell."
+    },
+    "G3056": {
+      "gloss": "account",
+      "kjv_usage": [
+        "account"
+      ],
+      "lemma": "λόγος",
+      "translit": "logos",
+      "pos": "Noun",
+      "strongs_def": "Word; message; account; matter."
+    },
+    "G3065": {
+      "gloss": "lucas",
+      "kjv_usage": [
+        "Lucas"
+      ],
+      "lemma": "Λουκᾶς",
+      "translit": "Loukas",
+      "pos": "Noun, prop",
+      "strongs_def": "Luke, a companion of Paul."
+    },
+    "G3122": {
+      "gloss": "specially",
+      "kjv_usage": [
+        "specially"
+      ],
+      "lemma": "μάλιστα",
+      "translit": "malista",
+      "pos": "Adv",
+      "strongs_def": "Most of all; especially."
+    },
+    "G3123": {
+      "gloss": "more",
+      "kjv_usage": [
+        "more",
+        "more"
+      ],
+      "lemma": "μᾶλλον",
+      "translit": "mallon",
+      "pos": "Adv",
+      "strongs_def": "More; rather; to a greater degree."
+    },
+    "G3138": {
+      "gloss": "marcus",
+      "kjv_usage": [
+        "Marcus"
+      ],
+      "lemma": "Μᾶρκος",
+      "translit": "Markos",
+      "pos": "Noun, prop",
+      "strongs_def": "Marcus/Mark, a Christian."
+    },
+    "G318": {
+      "gloss": "necessity",
+      "kjv_usage": [
+        "necessity"
+      ],
+      "lemma": "ἀνάγκη",
+      "translit": "anankē",
+      "pos": "Noun",
+      "strongs_def": "Necessity; compulsion; distress."
+    },
+    "G3361": {
+      "gloss": "not",
+      "kjv_usage": [
+        "not"
+      ],
+      "lemma": "μή",
+      "translit": "mē",
+      "pos": "Partic",
+      "strongs_def": "Not; lest (neg. particle for non-indicative)."
+    },
+    "G3417": {
+      "gloss": "mention",
+      "kjv_usage": [
+        "mention"
+      ],
+      "lemma": "μνεία",
+      "translit": "mneia",
+      "pos": "Noun",
+      "strongs_def": "Remembrance; mention."
+    },
+    "G3483": {
+      "gloss": "yea",
+      "kjv_usage": [
+        "Yea"
+      ],
+      "lemma": "ναί",
+      "translit": "nai",
+      "pos": "Interj",
+      "strongs_def": "Yes; indeed, truly."
+    },
+    "G3570": {
+      "gloss": "now",
+      "kjv_usage": [
+        "now",
+        "now"
+      ],
+      "lemma": "νῦν",
+      "translit": "nyn",
+      "pos": "Adv",
+      "strongs_def": "Now; at present; just now."
+    },
+    "G3578": {
+      "gloss": "lodging",
+      "kjv_usage": [
+        "lodging"
+      ],
+      "lemma": "ξενία",
+      "translit": "xenia",
+      "pos": "Noun",
+      "strongs_def": "Lodging; hospitality; guest-room."
+    },
+    "G3624": {
+      "gloss": "house",
+      "kjv_usage": [
+        "house"
+      ],
+      "lemma": "οἶκος",
+      "translit": "oikos",
+      "pos": "Noun",
+      "strongs_def": "House; household; family."
+    },
+    "G3682": {
+      "gloss": "onesimus",
+      "kjv_usage": [
+        "Onesimus"
+      ],
+      "lemma": "Ὀνήσιμος",
+      "translit": "Onēsimos",
+      "pos": "Noun, prop",
+      "strongs_def": "Onesimus, a Christian servant."
+    },
+    "G3685": {
+      "gloss": "joy",
+      "kjv_usage": [
+        "have",
+        "joy"
+      ],
+      "lemma": "ὀναίμην",
+      "translit": "onaimēn",
+      "pos": "Verb (opt)",
+      "strongs_def": "Let me have benefit/joy from; to derive profit."
+    },
+    "G373": {
+      "gloss": "refresh",
+      "kjv_usage": [
+        "refresh",
+        "refreshed"
+      ],
+      "lemma": "ἀναπαύω",
+      "translit": "anapauō",
+      "pos": "Verb",
+      "strongs_def": "To refresh; give rest."
+    },
+    "G3739": {
+      "gloss": "whom",
+      "kjv_usage": [
+        "Whom",
+        "whom"
+      ],
+      "lemma": "ὅς",
+      "translit": "hos",
+      "pos": "Rel pron",
+      "strongs_def": "Who, which, that (relative pronoun)."
+    },
+    "G3754": {
+      "gloss": "how",
+      "kjv_usage": [
+        "because",
+        "how"
+      ],
+      "lemma": "ὅτι",
+      "translit": "hoti",
+      "pos": "Conj",
+      "strongs_def": "That; because."
+    },
+    "G3756": {
+      "gloss": "not",
+      "kjv_usage": [
+        "Not"
+      ],
+      "lemma": "οὐ",
+      "translit": "ou",
+      "pos": "Partic",
+      "strongs_def": "Not; no (neg. of fact)."
+    },
+    "G3762": {
+      "gloss": "nothing",
+      "kjv_usage": [
+        "nothing"
+      ],
+      "lemma": "οὐδείς",
+      "translit": "oudeis",
+      "pos": "Pron",
+      "strongs_def": "No one; nothing."
+    },
+    "G3765": {
+      "gloss": "now",
+      "kjv_usage": [
+        "now"
+      ],
+      "lemma": "οὐκέτι",
+      "translit": "ouketi",
+      "pos": "Adv",
+      "strongs_def": "No longer; no more."
+    },
+    "G3767": {
+      "gloss": "therefore",
+      "kjv_usage": [
+        "therefore"
+      ],
+      "lemma": "οὖν",
+      "translit": "oun",
+      "pos": "Conj",
+      "strongs_def": "Therefore; then; so."
+    },
+    "G3825": {
+      "gloss": "again",
+      "kjv_usage": [
+        "again"
+      ],
+      "lemma": "πάλιν",
+      "translit": "palin",
+      "pos": "Adv",
+      "strongs_def": "Again; once more."
+    },
+    "G3842": {
+      "gloss": "always",
+      "kjv_usage": [
+        "always"
+      ],
+      "lemma": "πάντοτε",
+      "translit": "pantote",
+      "pos": "Adv",
+      "strongs_def": "Always; at all times."
+    },
+    "G3870": {
+      "gloss": "beseech",
+      "kjv_usage": [
+        "beseech",
+        "beseech"
+      ],
+      "lemma": "παρακαλέω",
+      "translit": "parakaleō",
+      "pos": "Verb",
+      "strongs_def": "To exhort; beseech; comfort."
+    },
+    "G3874": {
+      "gloss": "consolation",
+      "kjv_usage": [
+        "consolation"
+      ],
+      "lemma": "παράκλησις",
+      "translit": "paraklēsis",
+      "pos": "Noun",
+      "strongs_def": "Consolation; encouragement; exhortation."
+    },
+    "G3954": {
+      "gloss": "bold",
+      "kjv_usage": [
+        "bold"
+      ],
+      "lemma": "παρρησία",
+      "translit": "parrēsia",
+      "pos": "Noun",
+      "strongs_def": "Boldness; confidence; frankness."
+    },
+    "G3956": {
+      "gloss": "all",
+      "kjv_usage": [
+        "all",
+        "every"
+      ],
+      "lemma": "πᾶς",
+      "translit": "pas",
+      "pos": "Adj",
+      "strongs_def": "All; every; whole."
+    },
+    "G3962": {
+      "gloss": "father",
+      "kjv_usage": [
+        "Father"
+      ],
+      "lemma": "πατήρ",
+      "translit": "patēr",
+      "pos": "Noun",
+      "strongs_def": "Father; ancestor."
+    },
+    "G3972": {
+      "gloss": "paul",
+      "kjv_usage": [
+        "Paul",
+        "Paul",
+        "Paul"
+      ],
+      "lemma": "Παῦλος",
+      "translit": "Paulos",
+      "pos": "Noun, prop",
+      "strongs_def": "Paul the apostle."
+    },
+    "G3982": {
+      "gloss": "confidence",
+      "kjv_usage": [
+        "confidence"
+      ],
+      "lemma": "πείθω",
+      "translit": "peithō",
+      "pos": "Verb",
+      "strongs_def": "To persuade; in perf., to be confident."
+    },
+    "G3992": {
+      "gloss": "sent",
+      "kjv_usage": [
+        "sent",
+        "have"
+      ],
+      "lemma": "πέμπω",
+      "translit": "pempō",
+      "pos": "Verb",
+      "strongs_def": "To send; dispatch."
+    },
+    "G4053": {
+      "gloss": "more",
+      "kjv_usage": [
+        "more"
+      ],
+      "lemma": "περισσός",
+      "translit": "perissos",
+      "pos": "Adj/Adv",
+      "strongs_def": "Abundant; more; exceeding."
+    },
+    "G4102": {
+      "gloss": "faith",
+      "kjv_usage": [
+        "faith"
+      ],
+      "lemma": "πίστις",
+      "translit": "pistis",
+      "pos": "Noun",
+      "strongs_def": "Faith; trust; faithfulness."
+    },
+    "G4160": {
+      "gloss": "do",
+      "kjv_usage": [
+        "do",
+        "making"
+      ],
+      "lemma": "ποιέω",
+      "translit": "poieō",
+      "pos": "Verb",
+      "strongs_def": "To do; make; cause."
+    },
+    "G4183": {
+      "gloss": "great",
+      "kjv_usage": [
+        "great",
+        "much",
+        "much"
+      ],
+      "lemma": "πολύς",
+      "translit": "polys",
+      "pos": "Adj",
+      "strongs_def": "Much; many; great."
+    },
+    "G4214": {
+      "gloss": "how",
+      "kjv_usage": [
+        "how"
+      ],
+      "lemma": "πόσος",
+      "translit": "posos",
+      "pos": "Interr/Rel",
+      "strongs_def": "How much; how many."
+    },
+    "G4218": {
+      "gloss": "past",
+      "kjv_usage": [
+        "in",
+        "past",
+        "time"
+      ],
+      "lemma": "ποτέ",
+      "translit": "pote",
+      "pos": "Adv",
+      "strongs_def": "Once; formerly; at one time."
+    },
+    "G4314": {
+      "gloss": "with",
+      "kjv_usage": [
+        "with"
+      ],
+      "lemma": "πρός",
+      "translit": "pros",
+      "pos": "Prep",
+      "strongs_def": "To; toward; with (face-to-face)."
+    },
+    "G433": {
+      "gloss": "convenient",
+      "kjv_usage": [
+        "convenient"
+      ],
+      "lemma": "πρέπω",
+      "translit": "prepō",
+      "pos": "Verb",
+      "strongs_def": "To be fitting; proper."
+    },
+    "G4335": {
+      "gloss": "prayers",
+      "kjv_usage": [
+        "prayers",
+        "prayers"
+      ],
+      "lemma": "προσευχή",
+      "translit": "proseuchē",
+      "pos": "Noun",
+      "strongs_def": "Prayer; place of prayer."
+    },
+    "G4355": {
+      "gloss": "receive",
+      "kjv_usage": [
+        "receive",
+        "receive"
+      ],
+      "lemma": "προσλαμβάνω",
+      "translit": "proslambanō",
+      "pos": "Verb",
+      "strongs_def": "To receive; welcome; accept."
+    },
+    "G4561": {
+      "gloss": "flesh",
+      "kjv_usage": [
+        "flesh"
+      ],
+      "lemma": "σάρξ",
+      "translit": "sarx",
+      "pos": "Noun",
+      "strongs_def": "Flesh; body; human nature."
+    },
+    "G4572": {
+      "gloss": "self",
+      "kjv_usage": [
+        "own",
+        "self",
+        "thine"
+      ],
+      "lemma": "σεαυτοῦ",
+      "translit": "seautou",
+      "pos": "Pron",
+      "strongs_def": "Yourself (reflexive pronoun)."
+    },
+    "G4671": {
+      "gloss": "thee",
+      "kjv_usage": [
+        "thee"
+      ],
+      "lemma": "σοί",
+      "translit": "soi",
+      "pos": "Pron",
+      "strongs_def": "To you (second person singular dative)."
+    },
+    "G4698": {
+      "gloss": "bowels",
+      "kjv_usage": [
+        "bowels",
+        "bowels"
+      ],
+      "lemma": "σπλάγχνον",
+      "translit": "splagchnon",
+      "pos": "Noun",
+      "strongs_def": "Inward parts; affections; bowels."
+    },
+    "G4869": {
+      "gloss": "fellowprisoner",
+      "kjv_usage": [
+        "fellowprisoner"
+      ],
+      "lemma": "συναιχμάλωτος",
+      "translit": "synaichmalōtos",
+      "pos": "Noun",
+      "strongs_def": "Fellow prisoner; captive together."
+    },
+    "G4904": {
+      "gloss": "fellowlabourers",
+      "kjv_usage": [
+        "fellowlabourers",
+        "fellowlabourer"
+      ],
+      "lemma": "συνεργός",
+      "translit": "synergos",
+      "pos": "Noun",
+      "strongs_def": "Fellow worker; coworker."
+    },
+    "G4961": {
+      "gloss": "fellowsoldier",
+      "kjv_usage": [
+        "fellowsoldier"
+      ],
+      "lemma": "συστρατιώτης",
+      "translit": "systratiōtēs",
+      "pos": "Noun",
+      "strongs_def": "Fellow soldier."
+    },
+    "G5043": {
+      "gloss": "son",
+      "kjv_usage": [
+        "son"
+      ],
+      "lemma": "τέκνον",
+      "translit": "teknon",
+      "pos": "Noun",
+      "strongs_def": "Child; descendant; spiritual child."
+    },
+    "G5095": {
+      "gloss": "timothy",
+      "kjv_usage": [
+        "Timothy"
+      ],
+      "lemma": "Τιμόθεος",
+      "translit": "Timotheos",
+      "pos": "Noun, prop",
+      "strongs_def": "Timothy, companion of Paul."
+    },
+    "G5100": {
+      "gloss": "ought",
+      "kjv_usage": [
+        "ought"
+      ],
+      "lemma": "τις/τι",
+      "translit": "tis/ti",
+      "pos": "Pron",
+      "strongs_def": "Someone; something; a certain one/thing."
+    },
+    "G5108": {
+      "gloss": "such",
+      "kjv_usage": [
+        "such"
+      ],
+      "lemma": "τοιοῦτος",
+      "translit": "toioutos",
+      "pos": "Adj/Pron",
+      "strongs_def": "Such; of such a kind."
+    },
+    "G5216": {
+      "gloss": "your",
+      "kjv_usage": [
+        "your",
+        "your"
+      ],
+      "lemma": "ὑμῶν",
+      "translit": "hymōn",
+      "pos": "Pron",
+      "strongs_def": "Your (2nd person plural genitive)."
+    },
+    "G5218": {
+      "gloss": "obedience",
+      "kjv_usage": [
+        "obedience"
+      ],
+      "lemma": "ὑπακοή",
+      "translit": "hypakoē",
+      "pos": "Noun",
+      "strongs_def": "Obedience; compliance."
+    },
+    "G5228": {
+      "gloss": "than",
+      "kjv_usage": [
+        "above",
+        "stead",
+        "than"
+      ],
+      "lemma": "ὑπέρ",
+      "translit": "hyper",
+      "pos": "Prep",
+      "strongs_def": "For; on behalf of; above; beyond."
+    },
+    "G5371": {
+      "gloss": "philemon",
+      "kjv_usage": [
+        "Philemon"
+      ],
+      "lemma": "Φιλήμων",
+      "translit": "Philēmōn",
+      "pos": "Noun, prop",
+      "strongs_def": "Philemon, a Christian of Colossae."
+    },
+    "G5483": {
+      "gloss": "given",
+      "kjv_usage": [
+        "be",
+        "given"
+      ],
+      "lemma": "χαρίζομαι",
+      "translit": "charizomai",
+      "pos": "Verb",
+      "strongs_def": "To grant; show favor; forgive."
+    },
+    "G5485": {
+      "gloss": "grace",
+      "kjv_usage": [
+        "Grace",
+        "grace"
+      ],
+      "lemma": "χάρις",
+      "translit": "charis",
+      "pos": "Noun",
+      "strongs_def": "Grace; favor; kindness."
+    },
+    "G5495": {
+      "gloss": "hand",
+      "kjv_usage": [
+        "hand"
+      ],
+      "lemma": "χείρ",
+      "translit": "cheir",
+      "pos": "Noun",
+      "strongs_def": "Hand."
+    },
+    "G5547": {
+      "gloss": "christ",
+      "kjv_usage": [
+        "Christ",
+        "Christ",
+        "Christ",
+        "Christ",
+        "Christ"
+      ],
+      "lemma": "Χριστός",
+      "translit": "Christos",
+      "pos": "Noun, title",
+      "strongs_def": "Anointed One; the Messiah; Christ."
+    },
+    "G5563": {
+      "gloss": "departed",
+      "kjv_usage": [
+        "departed"
+      ],
+      "lemma": "χωρίζω",
+      "translit": "chōrizō",
+      "pos": "Verb",
+      "strongs_def": "To separate; depart."
+    },
+    "G5565": {
+      "gloss": "without",
+      "kjv_usage": [
+        "without"
+      ],
+      "lemma": "χωρίς",
+      "translit": "chōris",
+      "pos": "Prep",
+      "strongs_def": "Without; apart from."
+    },
+    "G5607": {
+      "gloss": "being",
+      "kjv_usage": [
+        "being"
+      ],
+      "lemma": "ὤν",
+      "translit": "ōn",
+      "pos": "Participle",
+      "strongs_def": "Being (participle of eimi)."
+    },
+    "G5610": {
+      "gloss": "season",
+      "kjv_usage": [
+        "season"
+      ],
+      "lemma": "ὥρα",
+      "translit": "hōra",
+      "pos": "Noun",
+      "strongs_def": "Hour; time; season."
+    },
+    "G5613": {
+      "gloss": "as",
+      "kjv_usage": [
+        "as",
+        "as",
+        "as"
+      ],
+      "lemma": "ὡς",
+      "translit": "hōs",
+      "pos": "Conj/Adv",
+      "strongs_def": "As; like; in the manner that."
+    },
+    "G568": {
+      "gloss": "receive",
+      "kjv_usage": [
+        "receive"
+      ],
+      "lemma": "ἀπέχω/ἀπολαμβάνω?",
+      "translit": "apechō/apolambanō?",
+      "pos": "Verb",
+      "strongs_def": "To receive in full; to have back (contextual)."
+    },
+    "G591": {
+      "gloss": "repay",
+      "kjv_usage": [
+        "repay",
+        "will"
+      ],
+      "lemma": "ἀποδίδωμι",
+      "translit": "apodidōmi",
+      "pos": "Verb",
+      "strongs_def": "To give back; repay; render."
+    },
+    "G682": {
+      "gloss": "apphia",
+      "kjv_usage": [
+        "Apphia"
+      ],
+      "lemma": "Ἀπφία",
+      "translit": "Apphia",
+      "pos": "Noun, prop",
+      "strongs_def": "Apphia, a Christian woman."
+    },
+    "G708": {
+      "gloss": "aristarchus",
+      "kjv_usage": [
+        "Aristarchus"
+      ],
+      "lemma": "Ἀρίσταρχος",
+      "translit": "Aristarchos",
+      "pos": "Noun, prop",
+      "strongs_def": "Aristarchus, a Christian."
+    },
+    "G751": {
+      "gloss": "archippus",
+      "kjv_usage": [
+        "Archippus"
+      ],
+      "lemma": "Ἀρχίππος",
+      "translit": "Archippos",
+      "pos": "Noun, prop",
+      "strongs_def": "Archippus, a Christian worker."
+    },
+    "G782": {
+      "gloss": "salute",
+      "kjv_usage": [
+        "salute"
+      ],
+      "lemma": "ἀσπάζομαι",
+      "translit": "aspazomai",
+      "pos": "Verb",
+      "strongs_def": "To greet; salute; welcome."
+    },
+    "G807": {
+      "gloss": "—",
+      "kjv_usage": []
+    },
+    "G846": {
+      "gloss": "him",
+      "kjv_usage": [
+        "him",
+        "he"
+      ],
+      "lemma": "αὐτός",
+      "translit": "autos",
+      "pos": "Pron",
+      "strongs_def": "He, she, it; self; same."
+    },
+    "G882": {
+      "gloss": "—",
+      "kjv_usage": []
+    },
+    "G890": {
+      "gloss": "unprofitable",
+      "kjv_usage": [
+        "unprofitable"
+      ],
+      "lemma": "ἄχρηστος",
+      "translit": "achrēstos",
+      "pos": "Adj",
+      "strongs_def": "Useless; unprofitable."
+    },
+    "G1223a": {
+      "gloss": "—",
+      "kjv_usage": []
+    },
+    "G2168": {
+      "gloss": "thank",
+      "kjv_usage": [
+        "thank"
+      ],
+      "lemma": "εὐχαριστέω",
+      "translit": "eucharisteō",
+      "pos": "Verb",
+      "strongs_def": "To give thanks; be thankful."
+    },
+    "G2228": {
+      "gloss": "or",
+      "kjv_usage": [
+        "or"
+      ],
+      "lemma": "ἤ",
+      "translit": "ē",
+      "pos": "Conj",
+      "strongs_def": "Or; either."
+    },
+    "G2398a": {
+      "gloss": "—",
+      "kjv_usage": []
+    },
+    "G3056a": {
+      "gloss": "—",
+      "kjv_usage": []
+    },
+    "G3754a": {
+      "gloss": "—",
+      "kjv_usage": []
+    },
+    "G3784": {
+      "gloss": "owest",
+      "kjv_usage": [
+        "owest",
+        "oweth"
+      ],
+      "lemma": "ὀφείλω",
+      "translit": "opheilō",
+      "pos": "Verb",
+      "strongs_def": "To owe; be indebted; ought."
+    },
+    "G4151": {
+      "gloss": "spirit",
+      "kjv_usage": [
+        "spirit"
+      ],
+      "lemma": "πνεῦμα",
+      "translit": "pneuma",
+      "pos": "Noun",
+      "strongs_def": "Spirit; wind; breath; the (Holy) Spirit."
+    },
+    "G4183a": {
+      "gloss": "—",
+      "kjv_usage": []
+    },
+    "G4246": {
+      "gloss": "aged",
+      "kjv_usage": [
+        "aged"
+      ],
+      "lemma": "πρεσβύτης",
+      "translit": "presbytēs",
+      "pos": "Noun",
+      "strongs_def": "An old man; an elder; the aged."
+    },
+    "G5029": {
+      "gloss": "perhaps",
+      "kjv_usage": [
+        "perhaps"
+      ],
+      "lemma": "τάχα",
+      "translit": "tacha",
+      "pos": "Adv",
+      "strongs_def": "Perhaps; possibly."
+    }
+  }
+  

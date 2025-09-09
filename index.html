@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Rose Bible KJV</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="w3-light-grey">
+
+  <!-- Page container, centered -->
+  <div class="w3-content w3-padding" style="max-width: 860px;">
+
+    <!-- Sticky (in-flow) header: occupies layout space, so no overlap -->
+    <header class="sticky-inflow w3-margin-bottom" role="banner">
+
+      <div class="w3-center w3-padding-16">
+        <h1 class="w3-margin-0 w3-text-grey">Rose Bible KJV + Strong's</h1>
+      </div>
+
+      <div class="w3-margin-top w3-white w3-card w3-round-large w3-padding-small">
+        <div class="w3-row-padding">
+          <div class="w3-half w3-margin-bottom">
+            <label for="bookSelect" class="w3-small w3-text-grey">Book</label>
+            <select id="bookSelect" class="w3-select w3-mobile" title="Book"></select>
+          </div>
+          <div class="w3-half">
+            <label for="chapterSelect" class="w3-small w3-text-grey">Chapter</label>
+            <select id="chapterSelect" class="w3-select w3-mobile" title="Chapter"></select>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Reader card (white, centered), text justified on mobile -->
+    <main class="w3-card-4 w3-round-xlarge w3-white w3-padding w3-margin-top">
+      <noscript><p class="w3-text-red">JavaScript is required to load the text.</p></noscript>
+      <div id="text" class="justify-mobile" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <!-- W3.CSS Centered Modal (mobile-friendly) -->
+  <div id="strongsModal" class="w3-modal w3-animate-opacity modal-center" aria-hidden="true" aria-labelledby="strongsTitle" aria-describedby="strongsBody">
+    <div class="w3-modal-content w3-card-4 w3-round-xlarge modal-box">
+      <header class="w3-container w3-light-grey w3-padding-small modal-header">
+        <button id="closeModal" class="w3-button w3-round-large w3-border w3-white" aria-label="Close" title="Close" style="line-height:1.2;">✕</button>
+        <h3 id="strongsTitle" class="w3-margin-small">Strong’s Entry</h3>
+      </header>
+      <div id="strongsBody" class="w3-container w3-padding entry"></div>
+      <footer class="w3-container w3-light-grey w3-padding-small w3-right-align">
+        <button id="closeModalBtn" class="w3-button w3-small w3-border">Close</button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
